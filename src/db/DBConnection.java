@@ -8,8 +8,8 @@ public class DBConnection {
             Class.forName("com.mysql.cj.jdbc.Driver");
             return DriverManager.getConnection(
                 "jdbc:mysql://localhost:3306/recommendation_db",
-                "root",
-                "v1i8s1h1@2005"
+                "YOUR_USERNAME",
+                "YOUR_PASSWORD"
             );
         } catch (Exception e) {
             e.printStackTrace();
