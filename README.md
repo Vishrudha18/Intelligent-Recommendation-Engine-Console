@@ -76,6 +76,15 @@ java -cp ".;bin;lib/mysql-connector-j-9.2.0.jar" Main
 5. Rate Item
 6. Exit
 
+<img width="1919" height="1006" alt="Image" src="https://github.com/user-attachments/assets/a694419c-bfd0-460d-b45c-697fa438199a" />
+
+<img width="1918" height="1003" alt="Image" src="https://github.com/user-attachments/assets/f841dbf7-bc40-45a6-ba85-2d08358e43f9" />
+
+<img width="1919" height="480" alt="Image" src="https://github.com/user-attachments/assets/4358bd7f-d238-4720-89d7-60b78f275c92" />
+
+<img width="1919" height="956" alt="Image" src="https://github.com/user-attachments/assets/699e2f12-7fae-4c6d-9d6e-997a0bf6e93c" />
+
+
 ## 🧠 Recommendation Logic
 
 - Filters items by category
